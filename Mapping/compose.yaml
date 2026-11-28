@@ -1,0 +1,17 @@
+﻿services:
+  mongodb:
+    restart: unless-stopped
+    image: mongo:7
+    container_name: mappingdb 
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongodb_data:/data/db
+  mapping:
+    image: mapping
+    build:
+      context: .
+      dockerfile: Mapping/Dockerfile
+
+volumes:
+  mongodb_data:
