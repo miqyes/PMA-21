@@ -1,0 +1,48 @@
+﻿services:
+  db:
+    image: postgres:16
+    container_name: students-db
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student_pass
+      POSTGRES_DB: studentsdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d studentsdb"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    container_name: students-api
+    working_dir: /app
+    command: dotnet run --project RestApi.csproj --no-launch-profile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      DOTNET_NOLOGO: "1"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      Storage__Provider: Postgres
+      Storage__Directory: /data
+      ConnectionStrings__Postgres: Host=db;Port=5432;Database=studentsdb;Username=student;Password=student_pass
+    ports:
+      - "8081:8080"
+    volumes:
+      - .:/app
+      - api_bin:/app/bin
+      - api_obj:/app/obj
+      - nuget_cache:/root/.nuget/packages  
+      - apidata:/data
+
+volumes:
+  pgdata:
+  apidata:
+  api_bin:
+  api_obj:
+  nuget_cache:
