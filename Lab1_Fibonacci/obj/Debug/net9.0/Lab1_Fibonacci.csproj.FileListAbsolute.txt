@@ -1,0 +1,16 @@
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\input.txt
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\Lab1_Fibonacci.exe
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\Lab1_Fibonacci.deps.json
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\Lab1_Fibonacci.runtimeconfig.json
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\Lab1_Fibonacci.dll
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\Lab1_Fibonacci.pdb
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.AssemblyInfo.cs
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.dll
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\refint\Lab1_Fibonacci.dll
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.pdb
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\Lab1_Fibonacci.genruntimeconfig.cache
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\obj\Debug\net9.0\ref\Lab1_Fibonacci.dll
+C:\Users\admin\Desktop\лабораторні\1\Lab1_Fibonacci\Lab1_Fibonacci\bin\Debug\net9.0\steps.txt
