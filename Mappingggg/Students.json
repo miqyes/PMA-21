@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "FirstName": "Bogdan",
+    "LastName": "Bruno",
+    "Contact": {
+      "Email": "Bogdan@gmail.com",
+      "Phone": "+380689317768",
+      "Address": {
+        "NativeCity": "Drogobych",
+        "PostalCode": "98078"
+      }
+    },
+    "Group": "PMA-21",
+    "Faculty": "PMI"
+  },
+  {
+    "id": 2,
+    "FirstName": "Olga",
+    "LastName": "Werty",
+    "Contact": {
+      "Email": "OW@gmail.com",
+      "Phone": "+380688892138",
+      "Address": {
+        "NativeCity": "Drogobych",
+        "PostalCode": "98078"
+      }
+    },
+    "Group": "PMA-22",
+    "Faculty": "PMI"
+  }
+]

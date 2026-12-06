@@ -1,0 +1,19 @@
+@Mappingggg_HostAddress = http://localhost:5228
+POST {{Mappingggg_HostAddress}}/api/Mapping/JsonToXml
+Content-Type: application/json
+Accept: application/xml
+ {  
+   "id": 2,
+    "FirstName": "Olga",
+    "LastName": "Werty",
+    "Contact": {
+      "Email": "OW@gmail.com",
+      "Phone": "+380688892138",
+      "Address": {
+        "NativeCity": "Drogobych",
+        "PostalCode": "98078"
+      }
+    },
+    "Group": "PMA-22",
+    "Faculty": "PMI"
+ }

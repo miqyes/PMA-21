@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Apping.Controllers.MappingController",
+    "Method": "ToXml",
+    "RelativePath": "api/Mapping/JsonToXml",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "Apping.Models.StudentJson",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
