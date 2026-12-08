@@ -19,7 +19,9 @@ class Program
 
         Fibonacci.Generate(count, numbers);
 
-        File.WriteAllText(OutputFilePath, string.Join(", ", numbers));
-        Console.WriteLine($"Saved in {OutputFilePath}");
+        string result = string.Join(",", numbers);
+        File.WriteAllText(OutputFilePath, result);
+        Console.WriteLine($"Result: {result}");
+        Console.WriteLine($"Saved in {Path.GetFullPath(OutputFilePath)}");
     }
 }

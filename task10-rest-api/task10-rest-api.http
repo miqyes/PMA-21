@@ -1,0 +1,59 @@
+@baseUrl = http://localhost:5050
+
+### Get all products
+GET {{baseUrl}}/api/products
+
+### Create product
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "price": 25000,
+  "quantity": 3
+}
+
+### Create second product
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Mouse",
+  "price": 500,
+  "quantity": 10
+}
+
+### Get product by id
+GET {{baseUrl}}/api/products/1
+
+### Update only price of product 1
+PATCH {{baseUrl}}/api/products/1
+Content-Type: application/json
+
+{
+  "price": 23000
+}
+
+### Delete product 2
+DELETE {{baseUrl}}/api/products/2
+
+### Error: product not found
+GET {{baseUrl}}/api/products/100
+
+### Error: empty name
+POST {{baseUrl}}/api/products
+Content-Type: application/json
+
+{
+  "name": "",
+  "price": 100,
+  "quantity": 1
+}
+
+### Error: negative price
+PATCH {{baseUrl}}/api/products/1
+Content-Type: application/json
+
+{
+  "price": -5
+}

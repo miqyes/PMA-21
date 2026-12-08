@@ -8,7 +8,7 @@ class Fibonacci
     {
         if (numbers.Count < 2) throw new ArgumentException("Need at least two starting numbers", nameof(numbers));
         if (numbers.Count >= count) return numbers;
-
+      
         numbers.Add(numbers[numbers.Count - 1] + numbers[numbers.Count - 2]);
         return Generate(count, numbers);
     }

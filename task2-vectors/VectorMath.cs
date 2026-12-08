@@ -14,7 +14,11 @@ public static class VectorMath
     {
         EnsureSameSize(a, b);
 
-        var parts = a.Zip(b, (x, y) => y == 0 ? "undefined" : Format(Math.Round(x / y, 2)));
+        var parts = new List<string>();
+        for (int i = 0; i < a.Length; i++)
+        {
+            parts.Add(b[i] == 0 ? "undefined" : Format(Math.Round(a[i] / b[i], 2)));
+        }
         return "(" + string.Join("; ", parts) + ")";
     }
 
@@ -23,7 +27,14 @@ public static class VectorMath
     private static double[] Combine(double[] a, double[] b, Func<double, double, double> operation)
     {
         EnsureSameSize(a, b);
-        return a.Zip(b, operation).ToArray();
+
+        double[] result = new double[a.Length];
+       
+        for (int i = 0; i < a.Length; i++)
+        {
+            result[i] = operation(a[i], b[i]);
+        }
+        return result;
     }
 
     private static void EnsureSameSize(double[] a, double[] b)
