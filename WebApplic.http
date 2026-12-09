@@ -1,0 +1,66 @@
+@WebApplic_HostAddress = http://127.0.0.1:8888
+
+### First student
+POST {{WebApplic_HostAddress}}/student
+Content-Type: application/json
+
+{
+  "fullName": "Anna Kokots",
+  "group": "PMA-21",
+  "averageScore": 96,
+  "salikovka": "LNU-101"
+}
+
+### Second student
+POST {{WebApplic_HostAddress}}/student
+Content-Type: application/json
+
+{
+  "fullName": "Artur Kokos",
+  "group": "PMA-21",
+  "averageScore": 70,
+  "salikovka": "LNU-111"
+}
+
+### Third student
+POST {{WebApplic_HostAddress}}/student
+Content-Type: application/json
+
+{
+  "fullName": "Antonina Semeriak",
+  "group": "PMA-21",
+  "averageScore": 81,
+  "salikovka": "LNU-888"
+}
+
+### Get all students
+GET {{WebApplic_HostAddress}}/student
+Accept: application/json
+
+### Get one student
+GET {{WebApplic_HostAddress}}/student/1
+Accept: application/json
+
+### Update score
+PATCH {{WebApplic_HostAddress}}/student/1
+Content-Type: application/json
+
+{
+  "averageScore": 99
+}
+
+### Delete student
+DELETE {{WebApplic_HostAddress}}/student/3
+
+### Error 404 - student not found
+GET {{WebApplic_HostAddress}}/student/999
+
+### Error 400 - empty name
+POST {{WebApplic_HostAddress}}/student
+Content-Type: application/json
+
+{
+  "fullName": " ",
+  "group": "PMA-21",
+  "averageScore": 80
+}
