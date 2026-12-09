@@ -1,0 +1,7 @@
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\bin\Debug\VectorClass1.exe.config
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\bin\Debug\VectorClass1.exe
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\bin\Debug\VectorClass1.pdb
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\obj\Debug\VectorClass1.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\obj\Debug\VectorClass1.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\obj\Debug\VectorClass1.exe
+C:\Users\asus\source\repos\VectorClass1\VectorClass1\obj\Debug\VectorClass1.pdb
