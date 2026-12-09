@@ -1,0 +1,7 @@
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\bin\Debug\VectorCalculus.exe.config
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\bin\Debug\VectorCalculus.exe
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\bin\Debug\VectorCalculus.pdb
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\obj\Debug\VectorCalculus.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\obj\Debug\VectorCalculus.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\obj\Debug\VectorCalculus.exe
+C:\Users\asus\source\repos\VectorCalculus\VectorCalculus\obj\Debug\VectorCalculus.pdb
