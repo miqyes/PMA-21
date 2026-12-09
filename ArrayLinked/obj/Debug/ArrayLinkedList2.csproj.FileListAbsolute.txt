@@ -1,0 +1,7 @@
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\bin\Debug\ArrayLinkedList2.exe.config
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\bin\Debug\ArrayLinkedList2.exe
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\bin\Debug\ArrayLinkedList2.pdb
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\obj\Debug\ArrayLinkedList2.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\obj\Debug\ArrayLinkedList2.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\obj\Debug\ArrayLinkedList2.exe
+C:\Users\asus\source\repos\ArrayLinkedList2\ArrayLinkedList2\obj\Debug\ArrayLinkedList2.pdb
