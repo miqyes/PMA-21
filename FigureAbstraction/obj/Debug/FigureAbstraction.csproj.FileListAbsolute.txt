@@ -1,0 +1,7 @@
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\bin\Debug\FigureAbstraction.exe.config
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\bin\Debug\FigureAbstraction.exe
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\bin\Debug\FigureAbstraction.pdb
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\obj\Debug\FigureAbstraction.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\obj\Debug\FigureAbstraction.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\obj\Debug\FigureAbstraction.exe
+C:\Users\asus\source\repos\FigureAbstraction\FigureAbstraction\obj\Debug\FigureAbstraction.pdb
